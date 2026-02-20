@@ -1,0 +1,11 @@
+C:\Projects\SpringBootHexagonalArchitecture\src\main\java\com\company\hexagon\adaptor\in\CreateOrderService.java
+C:\Projects\SpringBootHexagonalArchitecture\src\main\java\com\company\hexagon\adaptor\in\OrderController.java
+C:\Projects\SpringBootHexagonalArchitecture\src\main\java\com\company\hexagon\adaptor\out\OrderPersistenceAdapter.java
+C:\Projects\SpringBootHexagonalArchitecture\src\main\java\com\company\hexagon\adaptor\out\SpringDataOrderRepository.java
+C:\Projects\SpringBootHexagonalArchitecture\src\main\java\com\company\hexagon\config\BeanConfig.java
+C:\Projects\SpringBootHexagonalArchitecture\src\main\java\com\company\hexagon\domain\Order.java
+C:\Projects\SpringBootHexagonalArchitecture\src\main\java\com\company\hexagon\domain\OrderEntity.java
+C:\Projects\SpringBootHexagonalArchitecture\src\main\java\com\company\hexagon\HexagonApplication.java
+C:\Projects\SpringBootHexagonalArchitecture\src\main\java\ports\CreateOrderUseCase.java
+C:\Projects\SpringBootHexagonalArchitecture\src\main\java\ports\OrderRepository.java
+C:\Projects\SpringBootHexagonalArchitecture\src\main\java\ports\OrderRequest.java
